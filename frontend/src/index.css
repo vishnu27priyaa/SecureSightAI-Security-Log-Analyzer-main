@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  background-color: #071021;
+}
+
+body {
+  @apply bg-cyber-dark text-slate-100 antialiased;
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.card {
+  @apply bg-white/5 border border-white/10 backdrop-blur-xl rounded-3xl shadow-glass p-6;
+}
+
+.glow-heading {
+  text-shadow: 0 0 24px rgba(56, 189, 248, 0.25);
+}
