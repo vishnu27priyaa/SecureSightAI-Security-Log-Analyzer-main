@@ -1,0 +1,43 @@
+# Backend
+backend/.venv/
+backend/__pycache__/
+backend/*.egg-info/
+backend/dist/
+backend/build/
+backend/.pytest_cache/
+backend/*.pyc
+backend/.env
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env.local
+frontend/.env.*.local
+frontend/npm-debug.log*
+frontend/yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Saved Models
+saved_models/*.joblib
+saved_models/*.pkl
+saved_models/.drain3_state
+
+# Datasets
+datasets/
+!datasets/sample_*.csv
+!datasets/sample_*.log
